@@ -1,6 +1,4 @@
-# S✧fira
-
-Compilador didático desenvolvido em Ruby puro para um subconjunto da linguagem C. Projeto da disciplina de Compiladores (2026.2).
+# Compilador didático desenvolvido em Ruby puro para um subconjunto da linguagem C. Projeto da disciplina de Compiladores (2026.2).
 
 O programa lê um arquivo de código C e executa as três etapas principais diretamente no terminal: análise léxica (com tabela de símbolos), análise sintática (árvore sintática com recuperação de erros) e análise semântica (checagem de tipos e escopo).
 
